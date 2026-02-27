@@ -1,4 +1,5 @@
 #include "Win32Window.h"
+#include "Renderer.h"
 
 namespace Craft
 {
@@ -19,6 +20,7 @@ namespace Craft
 		// 창 등록 해제.
 		UnregisterClass(className.c_str(), instance);
 	}
+	
 	
 	bool Win32Window::Initialize()
 	{
