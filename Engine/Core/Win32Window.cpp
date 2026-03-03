@@ -1,5 +1,5 @@
 #include "Win32Window.h"
-#include "Renderer.h"
+//#include "Renderer.h"
 
 namespace Craft
 {

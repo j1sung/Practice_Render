@@ -48,6 +48,9 @@ namespace Craft
 		// 그래픽스 컨텍스트 객체 (장치 관리 등등).
 		std::unique_ptr<GraphicsContext> graphicsContext;
 
+		// 렌더러 객체(장면 그리기 담당).
+		std::unique_ptr<class Renderer> renderer; // 전방선언 여기서 class를 붙여서 했음 -> 많이 쓰이면 처음에 위에서 하는게 좋음
+
 		// 엔진 설정 변수.
 		EngineSetting setting;
 	};
